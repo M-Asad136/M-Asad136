@@ -10,7 +10,7 @@
 
 I'm Muhammad Asad, a Cyber Security student at FAST-NUCES Islamabad. I like taking a security idea from the lecture slides and turning it into something you can click through, break, and then fix.
 
-[LinkedIn](https://www.linkedin.com/in/Muhammad-Asad136/) · [Email](mailto:muhammadasad7859@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/M-Asad136/) · [Email](mailto:muhammadasad7859@gmail.com)
 
 ## Projects
 
@@ -36,4 +36,4 @@ I'm Muhammad Asad, a Cyber Security student at FAST-NUCES Islamabad. I like taki
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
-Always up for a chat about cryptography, CTFs, or web security. Reach me on [LinkedIn](https://www.linkedin.com/in/Muhammad-Asad136/) or by [email](mailto:muhammadasad7859@gmail.com).
+Always up for a chat about cryptography, CTFs, or web security. Reach me on [LinkedIn](https://www.linkedin.com/in/M-Asad136/) or by [email](mailto:muhammadasad7859@gmail.com).
