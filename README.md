@@ -8,7 +8,7 @@
 <img src="https://img.shields.io/badge/Building-Secure_Web_Apps-3B82F6?style=flat-square" alt="Building secure web apps" />
 </p>
 
-I'm Muhammad Asad, a Cyber Security student at FAST-NUCES Islamabad. I like taking a security idea from the lecture slides and turning it into something you can click through, break, and then fix.
+I'm Muhammad Asad, a Cyber Security student at FAST-NUCES Islamabad. I like turning security concepts into working systems: something you can click through, attack, and then harden.
 
 [LinkedIn](https://www.linkedin.com/in/M-Asad136/) · [Email](mailto:muhammadasad7859@gmail.com)
 
