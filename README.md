@@ -17,7 +17,6 @@ I'm Muhammad Asad, a Cyber Security student at FAST-NUCES Islamabad. I like taki
 | Project | What it is | Built with |
 |---|---|---|
 | **[Quorum Vault](https://github.com/M-Asad136/Quorum-Vault)** · [live demo](https://quorum-vault.onrender.com) | A 3-of-5 Shamir's Secret Sharing emergency vault. An AES-256-GCM key is split among 5 members; any 3 unlock it together in a live WebSocket ceremony, while any 2 learn nothing. Includes an attack lab with vulnerable vs patched modes (below-threshold guessing, malicious shares, timing side channel, weak RNG). Team project for CS-3002 Information Security. | Python, FastAPI, PyCryptodome, React, Vite, Tailwind |
-| **[Margalla Move Studio](https://github.com/M-Asad136/margalla-move-studio)** · [live demo](https://margalla-move-studio.vercel.app/) | A React site for a fictional Islamabad fitness studio: search and filter classes, build a booking plan, and check out against real business rules (capacity, level eligibility, group pricing), with automated tests. | React, React Router, Node test runner, Vercel |
 
 ## What I'm working on
 
